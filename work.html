@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="description" content="Work, case studies, and writing by Mike." />
+    <title>Work — Mike</title>
+    <link rel="stylesheet" href="css/styles.css" />
+  </head>
+  <body>
+    <a class="skip-link" href="#main">Skip to content</a>
+
+    <header class="site-header">
+      <div class="site-header__inner">
+        <a class="logo" href="index.html">Mike<span>.</span></a>
+        <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav">
+          <span class="visually-hidden">Menu</span>
+          <span class="nav-toggle__bar"></span>
+          <span class="nav-toggle__bar"></span>
+          <span class="nav-toggle__bar"></span>
+        </button>
+        <nav id="site-nav" class="site-nav" aria-label="Primary">
+          <a href="index.html">Home</a>
+          <a href="work.html" aria-current="page">Work</a>
+          <a href="about.html">About</a>
+          <a href="contact.html">Contact</a>
+        </nav>
+      </div>
+    </header>
+
+    <main id="main">
+      <header class="page-hero content-wrap">
+        <h1>Work &amp; writing</h1>
+        <p>
+          Case studies from day jobs, posts on front-end craft, and side projects that
+          never quite stay side-lined.
+        </p>
+      </header>
+
+      <section class="section section--tight">
+        <div class="content-wrap">
+          <div class="filter-bar" role="group" aria-label="Filter by type">
+            <button class="filter-btn" type="button" data-filter="all" aria-pressed="true">
+              All
+            </button>
+            <button class="filter-btn" type="button" data-filter="case-study" aria-pressed="false">
+              Case studies
+            </button>
+            <button class="filter-btn" type="button" data-filter="post" aria-pressed="false">
+              Posts
+            </button>
+            <button class="filter-btn" type="button" data-filter="project" aria-pressed="false">
+              Projects
+            </button>
+          </div>
+
+          <ul class="post-list">
+            <li class="post-list__item" data-category="case-study">
+              <a class="post-list__link" href="#">
+                <time class="post-list__date" datetime="2025-03-12">12 Mar 2025</time>
+                <div>
+                  <p class="post-list__meta"><span>Case study</span></p>
+                  <h3 class="post-list__title">Design system at scale</h3>
+                  <p class="post-list__excerpt">
+                    Component APIs, Figma sync, and rolling adoption across squads.
+                  </p>
+                </div>
+              </a>
+            </li>
+            <li class="post-list__item" data-category="post">
+              <a class="post-list__link" href="#">
+                <time class="post-list__date" datetime="2025-01-28">28 Jan 2025</time>
+                <div>
+                  <p class="post-list__meta"><span>Post</span></p>
+                  <h3 class="post-list__title">Container queries in production</h3>
+                  <p class="post-list__excerpt">
+                    Practical patterns before component-level layout went mainstream.
+                  </p>
+                </div>
+              </a>
+            </li>
+            <li class="post-list__item" data-category="project">
+              <a class="post-list__link" href="#">
+                <time class="post-list__date" datetime="2024-11-06">6 Nov 2024</time>
+                <div>
+                  <p class="post-list__meta"><span>Project</span></p>
+                  <h3 class="post-list__title">Setlist — gig journal</h3>
+                  <p class="post-list__excerpt">
+                    A minimal app for tracking mixes, BPM, and crowd energy.
+                  </p>
+                </div>
+              </a>
+            </li>
+            <li class="post-list__item" data-category="post">
+              <a class="post-list__link" href="#">
+                <time class="post-list__date" datetime="2024-08-14">14 Aug 2024</time>
+                <div>
+                  <p class="post-list__meta"><span>Post</span></p>
+                  <h3 class="post-list__title">Accessible focus rings that don't fight your brand</h3>
+                  <p class="post-list__excerpt">
+                    :focus-visible, contrast, and when to skip custom outlines.
+                  </p>
+                </div>
+              </a>
+            </li>
+            <li class="post-list__item" data-category="case-study">
+              <a class="post-list__link" href="#">
+                <time class="post-list__date" datetime="2023-10-02">2 Oct 2023</time>
+                <div>
+                  <p class="post-list__meta"><span>Case study</span></p>
+                  <h3 class="post-list__title">Marketing site migration to Astro</h3>
+                  <p class="post-list__excerpt">
+                    Islands architecture, 95+ Lighthouse, and a happier content team.
+                  </p>
+                </div>
+              </a>
+            </li>
+            <li class="post-list__item" data-category="project">
+              <a class="post-list__link" href="#">
+                <time class="post-list__date" datetime="2023-04-21">21 Apr 2023</time>
+                <div>
+                  <p class="post-list__meta"><span>Project</span></p>
+                  <h3 class="post-list__title">Run log — weekly mileage dashboard</h3>
+                  <p class="post-list__excerpt">
+                    Strava API experiments and charts for training blocks.
+                  </p>
+                </div>
+              </a>
+            </li>
+          </ul>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="site-footer__inner">
+        <div class="site-footer__bottom">
+          <p>© 2026 Mike</p>
+        </div>
+      </div>
+    </footer>
+
+    <script src="js/main.js" type="module"></script>
+  </body>
+</html>

@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="description" content="Contact Mike — front-end engineer." />
+    <title>Contact — Mike</title>
+    <link rel="stylesheet" href="css/styles.css" />
+  </head>
+  <body>
+    <a class="skip-link" href="#main">Skip to content</a>
+
+    <header class="site-header">
+      <div class="site-header__inner">
+        <a class="logo" href="index.html">Mike<span>.</span></a>
+        <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav">
+          <span class="visually-hidden">Menu</span>
+          <span class="nav-toggle__bar"></span>
+          <span class="nav-toggle__bar"></span>
+          <span class="nav-toggle__bar"></span>
+        </button>
+        <nav id="site-nav" class="site-nav" aria-label="Primary">
+          <a href="index.html">Home</a>
+          <a href="work.html">Work</a>
+          <a href="about.html">About</a>
+          <a href="contact.html" aria-current="page">Contact</a>
+        </nav>
+      </div>
+    </header>
+
+    <main id="main">
+      <header class="page-hero content-wrap">
+        <h1>Say hello</h1>
+        <p>
+          Open to senior front-end roles, freelance UI builds, and the occasional wedding
+          set. Email is fastest — form below is a placeholder until Astro + a form service.
+        </p>
+      </header>
+
+      <section class="section section--tight">
+        <div class="content-wrap contact-grid">
+          <div>
+            <h2 class="visually-hidden">Direct links</h2>
+            <ul class="contact-list">
+              <li>
+                <a href="mailto:hello@example.com">hello@example.com</a>
+                <span>Usually within 48 hours</span>
+              </li>
+              <li>
+                <a href="https://linkedin.com" rel="noopener noreferrer">LinkedIn</a>
+                <span>Professional enquiries</span>
+              </li>
+              <li>
+                <a href="https://github.com" rel="noopener noreferrer">GitHub</a>
+                <span>Code &amp; OSS</span>
+              </li>
+              <li>
+                <a href="https://soundcloud.com" rel="noopener noreferrer">SoundCloud</a>
+                <span>DJ bookings &amp; mixes</span>
+              </li>
+            </ul>
+          </div>
+
+          <form class="contact-form" action="#" method="post">
+            <h2>Send a message</h2>
+            <p class="text-muted" style="font-size: var(--text-sm); margin-block-end: var(--space-xl)">
+              Wire this to Formspree, Netlify Forms, or Astro API route later.
+            </p>
+            <label for="name">Name</label>
+            <input id="name" name="name" type="text" autocomplete="name" required />
+
+            <label for="email">Email</label>
+            <input id="email" name="email" type="email" autocomplete="email" required />
+
+            <label for="message">Message</label>
+            <textarea id="message" name="message" rows="5" required></textarea>
+
+            <button class="btn btn--primary" type="submit">Send message</button>
+          </form>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="site-footer__inner">
+        <div class="site-footer__bottom">
+          <p>© 2026 Mike</p>
+        </div>
+      </div>
+    </footer>
+
+    <script src="js/main.js" type="module"></script>
+  </body>
+</html>

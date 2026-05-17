@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="description" content="About Mike — front-end engineer, DJ, runner, gamer." />
+    <title>About — Mike</title>
+    <link rel="stylesheet" href="css/styles.css" />
+  </head>
+  <body>
+    <a class="skip-link" href="#main">Skip to content</a>
+
+    <header class="site-header">
+      <div class="site-header__inner">
+        <a class="logo" href="index.html">Mike<span>.</span></a>
+        <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav">
+          <span class="visually-hidden">Menu</span>
+          <span class="nav-toggle__bar"></span>
+          <span class="nav-toggle__bar"></span>
+          <span class="nav-toggle__bar"></span>
+        </button>
+        <nav id="site-nav" class="site-nav" aria-label="Primary">
+          <a href="index.html">Home</a>
+          <a href="work.html">Work</a>
+          <a href="about.html" aria-current="page">About</a>
+          <a href="contact.html">Contact</a>
+        </nav>
+      </div>
+    </header>
+
+    <main id="main">
+      <header class="page-hero content-wrap">
+        <h1>Builder by trade, curious everywhere else.</h1>
+        <p>
+          I'm a front-end engineer who cares about typography, performance, and teams that
+          ship without burning out. The rest of the story lives below the fold.
+        </p>
+      </header>
+
+      <section class="section">
+        <div class="content-wrap prose">
+          <p>
+            I got into the web because I loved the overlap of design and logic — the moment
+            when a layout clicks in the browser still feels like magic. These days I lead
+            UI work, mentor juniors, and push for accessible defaults in every PR.
+          </p>
+          <p>
+            When I'm not in Figma or VS Code, you'll find me behind decks (house, disco,
+            and whatever the crowd needs), on a Sunday long run, or late-night co-op on
+            PS5 with friends.
+          </p>
+        </div>
+
+        <div class="content-wrap" style="margin-block-start: var(--space-3xl)">
+          <div class="section__header">
+            <h2>Experience</h2>
+          </div>
+          <div class="timeline">
+            <article class="timeline__item">
+              <time datetime="2022">2022 — present</time>
+              <h3>Senior front-end engineer</h3>
+              <p>Product UI, design systems, and performance budgets for a growing SaaS team.</p>
+            </article>
+            <article class="timeline__item">
+              <time datetime="2018">2018 — 2022</time>
+              <h3>Front-end developer</h3>
+              <p>Agency work: campaigns, e-commerce, and headless CMS builds at pace.</p>
+            </article>
+            <article class="timeline__item">
+              <time datetime="2015">2015 — 2018</time>
+              <h3>Junior → mid developer</h3>
+              <p>Learned the craft — semantic HTML, Sass, and why git blame exists.</p>
+            </article>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="site-footer__inner">
+        <div class="site-footer__grid">
+          <div class="site-footer__brand">
+            <a class="logo" href="index.html">Mike<span>.</span></a>
+            <p>Front-end engineer. Occasional DJ. Reliable pacing on long runs.</p>
+          </div>
+          <div>
+            <h2>Explore</h2>
+            <ul>
+              <li><a href="work.html">Work &amp; writing</a></li>
+              <li><a href="about.html">About</a></li>
+              <li><a href="contact.html">Contact</a></li>
+            </ul>
+          </div>
+          <div>
+            <h2>Connect</h2>
+            <ul>
+              <li><a href="https://github.com" rel="noopener noreferrer">GitHub</a></li>
+              <li><a href="https://linkedin.com" rel="noopener noreferrer">LinkedIn</a></li>
+              <li><a href="https://soundcloud.com" rel="noopener noreferrer">SoundCloud</a></li>
+            </ul>
+          </div>
+          <div>
+            <h2>Elsewhere</h2>
+            <ul>
+              <li><a href="#">Strava</a></li>
+              <li><a href="#">PSN</a></li>
+              <li><a href="mailto:hello@example.com">hello@example.com</a></li>
+            </ul>
+          </div>
+        </div>
+        <div class="site-footer__bottom">
+          <p>© 2026 Mike</p>
+        </div>
+      </div>
+    </footer>
+
+    <script src="js/main.js" type="module"></script>
+  </body>
+</html>
