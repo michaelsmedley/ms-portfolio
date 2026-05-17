@@ -1,0 +1,11 @@
+[build]
+command = "npx eleventy"
+publish = "_site"
+
+[context.production]
+command = "npx eleventy"
+publish = "_site"
+
+[context.branch-deploy]
+command = "npx eleventy"
+publish = "_site"
