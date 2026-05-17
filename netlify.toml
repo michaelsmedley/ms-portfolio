@@ -1,3 +1,11 @@
+[build]
+command = "npx eleventy"
+publish = "_site"
+
+[context.production]
+command = "npx eleventy"
+publish = "_site"
+
 [context."2026"]
 command = ""
 publish = "."
