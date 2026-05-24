@@ -1,0 +1,13 @@
+---
+import PostList from "../../PostList/PostList.astro";
+---
+
+<section class="bg-charcoal p-4 py-20">
+  <div class="container-sm">
+    <div class="flex justify-between items-center mb-12">
+      <h2 class="text-h2 font-display">Latest Notes</h2>
+      <a href="/">All notes <span>&rarr;</span></a>
+    </div>
+    <PostList limit="5" />
+  </div>
+</section>

@@ -1,11 +1,23 @@
 ---
-import Welcome from '../components/Welcome.astro';
-import Layout from '../layouts/Layout.astro';
+import Layout from "../layouts/Layout.astro";
+import Header from "../components/Header/Header.astro";
+import Footer from "../components/Footer/Footer.astro";
+import HomeBanner from "../components/HomePage/HomeBanner/HomeBanner.astro";
+import Intro from "../components/HomePage/Intro/Intro.astro";
+import Posts from "../components/HomePage/Posts/Posts.astro";
+import InterestGrid from "../components/HomePage/InterestGrid/InterestGrid.astro";
 
 // Welcome to Astro! Wondering what to do next? Check out the Astro documentation at https://docs.astro.build
 // Don't want to use any of this? Delete everything in this file, the `assets`, `components`, and `layouts` directories, and start fresh.
 ---
 
 <Layout>
-	<Welcome />
+  <Header />
+  <main>
+    <HomeBanner />
+    <Intro />
+    <InterestGrid />
+    <Posts />
+  </main>
+  <Footer />
 </Layout>

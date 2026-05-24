@@ -1,0 +1,98 @@
+@import url("https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400..700;1,9..144,400..600&family=Inter:wght@400;500;600&display=swap");
+@import "tailwindcss";
+
+@theme {
+  --color-persimmon: #ff7433;
+  --color-charcoal: #fcf5ed;
+  --color-jet-black: #191919;
+  --color-dove-gray: #d6cfc7;
+
+  --font-body: "Inter", system-ui, -apple-system, sans-serif;
+  --font-display: "Fraunces", Georgia, "Times New Roman", serif;
+
+  --text-lg: clamp(1.125rem, 1rem + 0.5vw, 1.25rem);
+  --text-sm: clamp(0.875rem, 0.82rem + 0.25vw, 0.9375rem);
+  --text-h1: clamp(2.75rem, 2rem + 3.5vw, 5rem);
+  --text-h2: clamp(1.75rem, 1.4rem + 1.4vw, 2.5rem);
+  --text-h3: clamp(1.375rem, 1.15rem + 0.9vw, 1.75rem);
+  --text-h4: clamp(1rem, 0.95rem + 0.3vw, 1.0625rem);
+}
+
+/** Generic/globals **/
+@layer base {
+  body,
+  html {
+    @apply font-body bg-charcoal;
+  }
+  main p + p {
+    @apply mt-6;
+  }
+
+  a {
+    @apply underline underline-offset-4 transition-all duration-200 ease-in-out;
+
+    &:hover {
+        @apply text-persimmon;
+    }
+  }
+
+  h1,h2,h3,h4,h5 {
+    @apply font-display;
+  }
+
+  h1 {
+    @apply text-h1;
+  }
+  h2 {
+    @apply text-h2;
+  }
+  h3 {
+    @apply text-h3;
+  }
+  h4 {
+    @apply text-h4;
+  }
+
+  header {
+    svg {
+      path {
+        @apply fill-jet-black;
+      }
+    }
+  }
+
+  footer {
+    svg {
+      path {
+        @apply fill-charcoal;
+      }
+    }
+    a {
+      @apply no-underline;
+    }
+
+    h4{
+      @apply mb-4;
+    }
+
+    li + li {
+      @apply mt-3;
+    }
+  }
+}
+
+@layer components {
+
+  .button-style {
+    @apply no-underline border border-dove-gray px-6 py-3 inline-block rounded-full text-sm font-bold;
+  }
+}
+
+@layer utilities {
+    .flow * + * {
+        @apply mt-5;
+    }
+}
+@utility container-sm {
+  @apply max-w-5xl mx-auto;
+}

@@ -1,0 +1,99 @@
+---
+import { Image } from "astro:assets";
+import Logo from "./../../assets/logo.svg";
+---
+
+<footer class="bg-jet-black text-charcoal px-4 py-20">
+  <div class="container-sm">
+    <div class="grid grid-cols-1 md:grid-cols-[1.5fr_repeat(3,1fr)] gap-12">
+      <div>
+        <Logo class="mb-4" />
+        <p>
+          Front-end engineer based in the UK. Building thoughtful interfaces and
+          mixing the occasional weekend set.
+        </p>
+      </div>
+      <div>
+        <h4>Explore</h4>
+        <ul>
+          <li><a href="/about">About</a></li>
+          <li><a href="/notes">Notes</a></li>
+          <li><a href="/contact">Contact</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Connect</h4>
+        <ul>
+          <li>
+            <a
+              href="https://github.com/michaelsmedley"
+              target="_blank"
+              rel="noopener nofollow">Github</a
+            >
+          </li>
+          <li>
+            <a
+              href="https://www.linkedin.com/in/smdly/"
+              target="_blank"
+              rel="noopener nofollow">LinkedIn</a
+            >
+          </li>
+          <li>
+            <a
+              href="https://soundcloud.com/smdly"
+              target="_blank"
+              rel="noopener nofollow">Soundcloud</a
+            >
+          </li>
+        </ul>
+      </div>
+      <div>
+        <h4>Elsewhere</h4>
+        <ul>
+          <li>
+            <a
+              href="https://www.strava.com/athletes/smdly"
+              target="_blank"
+              rel="noopener nofollow">Strava</a
+            >
+          </li>
+          <li>
+            <a
+              href="https://psnprofiles.com/mikeds"
+              target="_blank"
+              rel="noopener nofollow">PSN</a
+            >
+          </li>
+          <li><a href="mailto:hi@michael-smedley.co.uk">Say Hi</a></li>
+        </ul>
+      </div>
+    </div>
+    <hr class="my-6 border-0 border-b border-charcoal" />
+    <div class="flex flex-col md:flex-row justify-between text-xs">
+      <p>
+        &copy; Michael Smedley <a
+          href="https://web.archive.org/web/20070505040241/http://www.michael-smedley.co.uk/"
+          class="underline">2007</a
+        > - 2026
+      </p>
+      <p>
+        Built with <a
+          href="https://astro.build"
+          target="_blank"
+          class="underline"
+          rel="noopener nofollow">Astro</a
+        >. Hosted on <a
+          href="https://www.netlify.com"
+          target="_blank"
+          class="underline"
+          rel="noopener nofollow">Netlify</a
+        >. Code on <a
+          href="https://github.com/michaelsmedley/ms-portfolio"
+          target="_blank"
+          class="underline"
+          rel="noopener nofollow">Github</a
+        >.
+      </p>
+    </div>
+  </div>
+</footer>
