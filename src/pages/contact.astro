@@ -1,0 +1,58 @@
+---
+import Header from "../components/Header/Header.astro";
+import Footer from "../components/Footer/Footer.astro";
+import Layout from "../layouts/Layout.astro";
+---
+
+<Layout>
+  <Header />
+  <main>
+    <section
+      class="px-4 py-20 mb-5 container-sm grid grid-cols-1 md:grid-cols-[42ch_1fr] gap-6 border-b border-dove-gray"
+    >
+      <div>
+        <h1 class="text-subheader mb-4 font-normal">Say Hello</h1>
+        <p class="text-lg text-jet-black/60">
+          Drop me a message about anything - web design, DJ'ing, running,
+          gaming, Arsenal, or anything else!
+        </p>
+      </div>
+    </section>
+
+    <section class="p-4 container-sm">
+      <ul class="grid gap-4">
+        <li class="">
+          <a
+            href="mailto:hello@michael-smedley.co.uk"
+            class="no-underline font-bold">hello@michael-smedley.co.uk</a>
+          <span class="block text-jet-black/60 ">Usually within 48 hours</span>
+        </li>
+        <li class="">
+          <a
+            href="https://www.linkedin.com/in/smdly/"
+            rel="noopener noreferrer"
+            class="no-underline font-bold">LinkedIn</a
+          >
+          <span class="block text-jet-black/60">Professional enquiries</span>
+        </li>
+        <li class="">
+          <a
+            href="https://github.com/michaelsmedley"
+            rel="noopener noreferrer"
+            class="no-underline font-bold">GitHub</a
+          >
+          <span class="block text-jet-black/60">Code &amp; OSS</span>
+        </li>
+        <li class="">
+          <a
+            href="https://soundcloud.com/smdly"
+            rel="noopener noreferrer"
+            class="no-underline font-bold">SoundCloud</a
+          >
+          <span class="block text-jet-black/60">DJ bookings &amp; mixes</span>
+        </li>
+      </ul>
+    </section>
+  </main>
+  <Footer />
+</Layout>
