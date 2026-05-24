@@ -39,9 +39,7 @@ const categorySlug = slugify(frontmatter.category);
     <link rel="icon" href="/favicon.ico" />
     <meta name="generator" content={Astro.generator} />
     <title>Astro Basics</title>
-    <style>
-      
-    </style>
+    <style></style>
   </head>
   <body>
     <Header />
@@ -54,16 +52,14 @@ const categorySlug = slugify(frontmatter.category);
           <p class="text-lg">{frontmatter.teaser}</p>
         </div>
       </div>
-      <div class="container-sm flow mb-20">
+      <div class="container-sm flow mb-20 px-4">
         <p class="mb-10">
           Posted on {
             new Date(frontmatter.pubDate).toLocaleDateString(
               "en-GB",
               dateOptions,
             )
-          } and filed under <a href={`/notes/categories/${categorySlug}`}
-            >{frontmatter.category}</a
-          >.
+          } and filed under {frontmatter.category}.
         </p>
         <slot />
       </div>

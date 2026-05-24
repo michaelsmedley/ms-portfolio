@@ -1,0 +1,68 @@
+import type { JSX } from "astro/jsx-runtime";
+import PostCard from "../Cards/PostCard/PostCard";
+import { useMemo, useState } from "react";
+
+export default function NotesFilter({
+  categories,
+  posts,
+}: {
+  categories: string[];
+  posts: any[];
+}): JSX.Element {
+  const [category, setCategory] = useState<string | null>(null);
+  const [filteredPosts, setFilteredPosts] = useState<any[]>(posts);
+
+  const toggleCategory = (cat: string): void => {
+    setCategory(category == cat ? null : cat);
+  };
+
+  useMemo(() => {
+    if (!category) {
+      setFilteredPosts(posts);
+      return;
+    }
+
+    const postsToFilter = posts.filter((post) => {
+      return post.frontmatter.category == category;
+    });
+    setFilteredPosts(postsToFilter);
+  }, [category]);
+  return (
+    <>
+      {categories.length > 0 && (
+        <section className="px-4 my-5">
+          <div className="container-sm overflow-scroll scrollbar-none">
+            <ul className="flex gap-4">
+              {categories.map((cat: string) => (
+                <li>
+                  <button
+                    onClick={() => toggleCategory(cat)}
+                    className={`button-style hover:border-persimmon hover:text-persimmon cursor-pointer ${cat == category ? "border-persimmon text-persimmon" : ""}`}
+                  >
+                    {cat}
+                  </button>
+                </li>
+              ))}
+            </ul>
+          </div>
+        </section>
+      )}
+
+      <section className="px-4 my-5">
+        <div className="container-sm">
+          {filteredPosts.length == 0 && <p>Hmm, nothing to see here</p>}
+
+          {filteredPosts.length > 0 && (
+            <ul>
+              {filteredPosts.map((post) => (
+                <li>
+                  <PostCard post={post} />
+                </li>
+              ))}
+            </ul>
+          )}
+        </div>
+      </section>
+    </>
+  );
+}

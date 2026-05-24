@@ -89,7 +89,7 @@
     }
   }
 
-  .notes main {
+  html.notes {
     scroll-timeline: --page-scroll block;
   }
 
@@ -110,7 +110,7 @@
 
 @layer components {
   .button-style {
-    @apply no-underline border border-dove-gray px-6 py-3 inline-block rounded-full text-sm font-bold;
+    @apply  transition-all duration-200 ease-in-out no-underline border border-dove-gray px-6 py-3 inline-block rounded-full text-sm font-bold;
   }
 }
 

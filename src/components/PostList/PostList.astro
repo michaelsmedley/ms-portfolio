@@ -1,11 +1,16 @@
 ---
-import PostCard from "./../Cards/PostCard/PostCard.astro";
-const { limit, page } = Astro.props;
+import PostCard from "../Cards/PostCard/PostCard";
+const { limit } = Astro.props;
 const allPosts = Object.values(import.meta.glob("./../../pages/notes/*.md", {eager: true}));
 
 const postsToShow = allPosts.slice(0, limit ?? 9999);
 ---
-
+{postsToShow.length == 0 && (
+<p>Hmm, nothing to see here...</p>
+)}
+{postsToShow.length > 0 && (
 <ul>
   {postsToShow.map((post) => <li><PostCard post={post} /></li>)}
 </ul>
+)}
+
