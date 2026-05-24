@@ -1,0 +1,8 @@
+---
+const {date, datestring, role} = Astro.props;
+---
+<article class="timeline__item text-jet-black/60">
+  <time datetime={date} class="uppercase text-persimmon text-xs">{datestring}</time>
+  <h3 class="text-jet-black">{role}</h3>
+  <slot />
+</article>

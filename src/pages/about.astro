@@ -1,0 +1,102 @@
+---
+import Header from "../components/Header/Header.astro";
+import Footer from "../components/Footer/Footer.astro";
+import Layout from "../layouts/Layout.astro";
+import TimelineCard from "../components/Cards/TimelineCard/TimelineCard.astro";
+---
+
+<Layout>
+  <Header />
+  <main>
+    <section
+      class="px-4 py-20 mb-20 container-sm grid grid-cols-1 md:grid-cols-[42ch_1fr] gap-6 border-b border-dove-gray"
+    >
+      <div>
+        <h1 class="text-subheader mb-4 font-normal">
+          My name's Mike, and I love the Internet.
+        </h1>
+        <p class="text-lg text-jet-black/60">
+          I have seen the shift from HTML, CSS and FTP towards serverless,
+          front-end frameworks, and now excited to see the shift towards AI and
+          agentic development.
+        </p>
+      </div>
+    </section>
+
+    <section class="px-4 my-20 container-sm gap-6">
+      <div class="max-w-[65ch] mx-auto">
+        <p>
+          I started to look into web design when I was 13 years old, making
+          basic websites with iframes and animated gifs using FrontPage Express.
+          Almost 30 years later, I help build and deploy servlerless apps
+          powered by NextJS.
+        </p>
+
+        <p>
+          Away from web design, I love spending time with my wife and two boys.
+          I bought myself an <a
+            href="https://www.pioneerdj.com/en/product/all-in-one-dj-systems/opus-quad/"
+            target="_blank"
+            rel="noopener nofollow">all-in-one DJ system</a
+          > in my early fourties as part of my midlife crisis. I also love gaming
+          on my PS5, and I am a huge Arsenal supporter.
+        </p>
+      </div>
+    </section>
+
+    <section class="px-4 my-20">
+      <div class="container-sm">
+        <h2 class="mb-12">Experience</h2>
+
+        <div class="flex flex-col gap-12 border-l-2 border-dove-gray/60 pl-8">
+          <TimelineCard
+            date="2022"
+            datestring="2022 - present"
+            role="CACI - Senior Front End Developer"
+          >
+            <p>
+              Initially hired to help work on a combination of AEM and VueJS, I
+              have also help build apps in NextJS. I have also work on the AEM
+              as a Cloud Service.
+            </p>
+          </TimelineCard>
+          <TimelineCard
+            date="2019"
+            datestring="2019 - 2022"
+            role="every1 - Front End Developer"
+          >
+            <p>
+              Creating apps and websites using VueJS, including using the Vue
+              Storefront framework. Also building iOS/Android apps using
+              Nativescript
+            </p>
+          </TimelineCard>
+          <TimelineCard
+            date="2016"
+            datestring="2016 - 2019"
+            role="Skiddle - Front End Developer"
+          >
+            <p>
+              My last PHP role, working on the UK's busiest ticketing website,
+              also integrating AWS services such as SQS, CloudWatch, Lambda and
+              Amplify
+            </p>
+          </TimelineCard>
+          <TimelineCard
+            date="2007"
+            datestring="2007 - 2016"
+            role="Web developer"
+          >
+            <p>
+              My first 10 years since leaving university involved working with
+              PHP, MySQL, as well as standard HTML, CSS and Javascript. It
+              helped me create a foundation in creating functional, accessible,
+              reliable websites.
+            </p>
+          </TimelineCard>
+        </div>
+      </div>
+    </section>
+    <Footer />
+  </main>
+</Layout>

@@ -6,9 +6,9 @@ interface LinkInterface {
 export default function NavOptions() {
   const links: LinkInterface[] = [
     { text: "Home", link: "/" },
-    { text: "About", link: "/" },
-    { text: "Notes", link: "/" },
-    { text: "Contact", link: "/" },
+    { text: "About", link: "/about" },
+    { text: "Notes", link: "/notes" },
+    { text: "Contact", link: "/contact" },
   ];
 
   return (
