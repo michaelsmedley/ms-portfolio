@@ -88,6 +88,24 @@
       @apply mt-3;
     }
   }
+
+  .notes main {
+    scroll-timeline: --page-scroll block;
+  }
+
+  @keyframes grow-progress {
+    from {
+      transform: scaleX(0);
+    }
+    to {
+      transform: scaleX(1);
+    }
+  }
+
+  .progress {
+    @apply fixed inset-0 w-full z-30 h-0.5 bg-persimmon origin-[0_50%] animate-[grow-progress_auto_linear]
+         [animation-timeline:--page-scroll];
+  }
 }
 
 @layer components {
