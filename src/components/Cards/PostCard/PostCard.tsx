@@ -6,6 +6,7 @@ type PostMeta = {
   category: string;
   title: string;
   teaser: string;
+  id: number | string;
 };
 
 type Post = {
@@ -44,7 +45,7 @@ export default function PostCard({ post }: Props) {
           </p>
 
           <h3 className="text-h3 font-display text-jet-black">
-            {postMeta.title}
+            {postMeta.title} {postMeta.id}
           </h3>
 
           <p>{postMeta.teaser}</p>

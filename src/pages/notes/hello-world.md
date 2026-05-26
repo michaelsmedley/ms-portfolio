@@ -6,6 +6,7 @@ pubDate: 2026-09-23
 teaser: This is the teaser text, hopefully this is what shows up..?
 slug: hello-world
 layout: ../../layouts/Notes.astro
+id: 1
 ---
 
 ## Hello there!

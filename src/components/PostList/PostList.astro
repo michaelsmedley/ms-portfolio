@@ -3,7 +3,7 @@ import PostCard from "../Cards/PostCard/PostCard";
 const { limit } = Astro.props;
 const allPosts = Object.values(import.meta.glob("./../../pages/notes/*.md", {eager: true}));
 
-const postsToShow = allPosts.slice(0, limit ?? 9999);
+const postsToShow = allPosts.sort((a, b) => b.frontmatter.id - a.frontmatter.id).slice(0, limit ?? 9999);
 ---
 {postsToShow.length == 0 && (
 <p>Hmm, nothing to see here...</p>
