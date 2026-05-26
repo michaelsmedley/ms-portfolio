@@ -70,6 +70,10 @@
     }
   }
 
+  #site-nav a[aria-current="page"] {
+    color: red;
+  }
+
   footer {
     svg {
       path {
@@ -110,7 +114,26 @@
 
 @layer components {
   .button-style {
-    @apply  transition-all duration-200 ease-in-out no-underline border border-dove-gray px-6 py-3 inline-block rounded-full text-sm font-bold;
+    @apply transition-all duration-200 ease-in-out no-underline border border-dove-gray px-6 py-3 inline-block rounded-full text-sm font-bold;
+  }
+
+  .menu-toggle {
+    @apply relative flex items-center h-5;
+
+    .menu-toggle__bar,
+    .menu-toggle__bar::before,
+    .menu-toggle__bar::after {
+      @apply w-5 h-0.5 bg-jet-black block;
+    }
+
+    .menu-toggle__bar::before,
+    .menu-toggle__bar::after {
+      @apply absolute -mt-1.5 content-[""];
+    }
+
+    .menu-toggle__bar::after {
+      @apply mt-1.5;
+    }
   }
 }
 

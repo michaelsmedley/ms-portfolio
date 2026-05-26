@@ -1,6 +1,7 @@
 ---
 import Logo from "./../../assets/logo.svg";
 import NavOptions from "./NavOptions";
+const {pathname} = Astro.url;
 ---
 
 <header class="bg-charcoal/88 text-jet-black p-4 sticky backdrop-blur-md top-0 z-10 border-b border-dove-gray">
@@ -9,8 +10,8 @@ import NavOptions from "./NavOptions";
       <a href="/"><Logo height={30} /></a>
     </div>
     <div class="w-1/2 text-right">
-      <nav>
-        <NavOptions />
+      <nav class="flex justify-end">
+        <NavOptions pathname={pathname} client:load />
       </nav>
     </div>
   </div>
