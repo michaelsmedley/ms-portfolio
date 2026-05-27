@@ -31,13 +31,14 @@ export default function NotesFilter({
     <>
       {categories.length > 0 && (
         <section className="px-4 my-5">
-          <div className="container-sm overflow-scroll scrollbar-none">
+          <div className="container-sm overflow-x-auto scrollbar-thin">
             <ul className="flex gap-4">
               {categories.map((cat: string) => (
                 <li>
                   <button
                     onClick={() => toggleCategory(cat)}
                     className={`button-style hover:border-persimmon hover:text-persimmon cursor-pointer ${cat == category ? "border-persimmon text-persimmon" : ""}`}
+                    aria-pressed={cat == category}
                   >
                     {cat}
                   </button>
@@ -53,7 +54,7 @@ export default function NotesFilter({
           {filteredPosts.length == 0 && <p>Hmm, nothing to see here</p>}
 
           {filteredPosts.length > 0 && (
-            <ul>
+            <ul aria-live="polite">
               {filteredPosts.map((post) => (
                 <li>
                   <PostCard post={post} />
