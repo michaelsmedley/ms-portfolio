@@ -9,25 +9,8 @@ const dateOptions: object = {
   day: "numeric",
 };
 
-function slugify(input: string): string {
-  if (!input) return "";
+const pageTitle = `${frontmatter.title} | Michael Smedley`
 
-  // make lower case and trim
-  var slug = input.toLowerCase().trim();
-
-  // remove accents from charaters
-  slug = slug.normalize("NFD").replace(/[\u0300-\u036f]/g, "");
-
-  // replace invalid chars with spaces
-  slug = slug.replace(/[^a-z0-9\s-]/g, " ").trim();
-
-  // replace multiple spaces or hyphens with a single hyphen
-  slug = slug.replace(/[\s-]+/g, "-");
-
-  return slug;
-}
-
-const categorySlug = slugify(frontmatter.category);
 ---
 
 <!doctype html>
@@ -38,13 +21,13 @@ const categorySlug = slugify(frontmatter.category);
     <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
     <link rel="icon" href="/favicon.ico" />
     <meta name="generator" content={Astro.generator} />
-    <title>Astro Basics</title>
+    <title>{pageTitle}</title>
     <style></style>
   </head>
   <body>
     <Header />
     <div class="progress"></div>
-    <main>
+    <main id="main-content">
       <div class="bg-dove-gray p-4 py-40 mb-10">
         <div class="container-sm">
           <h1 class="text-h1 font-display">{frontmatter.title}</h1>

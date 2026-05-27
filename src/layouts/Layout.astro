@@ -1,5 +1,7 @@
 ---
 import "./../styles/global.css";
+const {title} = Astro.props;
+const pageTitle = title ? `${title} | Michael Smedley` : "Michael Smedley | Front End Web developer";
 ---
 
 <!doctype html>
@@ -10,7 +12,7 @@ import "./../styles/global.css";
 		<link rel="icon" type="image/svg+xml" href="/favicon.svg" />
 		<link rel="icon" href="/favicon.ico" />
 		<meta name="generator" content={Astro.generator} />
-		<title>Michael Smedley | Front End Web developer</title>
+		<title>{pageTitle}</title>
 	</head>
 	<body>
 		<slot />

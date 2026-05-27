@@ -4,6 +4,8 @@ import Footer from "../../components/Footer/Footer.astro";
 import Layout from "../../layouts/Layout.astro";
 import NotesFilter from "./../../components/NotesFilter/NotesFilter";
 
+const pageTitle = "Notes";
+
 const allPosts = Object.values(
   import.meta.glob("./../../pages/notes/*.md", { eager: true }),
 );
@@ -13,9 +15,9 @@ const categories = [
 ].sort();
 ---
 
-<Layout>
+<Layout title={pageTitle}>
   <Header />
-  <main>
+  <main id="main-content">
     <section
       class="px-4 py-20 mb-5 container-sm grid grid-cols-1 md:grid-cols-[42ch_1fr] gap-6 border-b border-dove-gray"
     >

@@ -1,5 +1,4 @@
 ---
-import { Image } from "astro:assets";
 import Logo from "./../../assets/logo.svg";
 ---
 
@@ -7,7 +6,7 @@ import Logo from "./../../assets/logo.svg";
   <div class="container-sm">
     <div class="grid grid-cols-1 md:grid-cols-[1.5fr_repeat(3,1fr)] gap-12">
       <div>
-        <Logo class="mb-4" />
+        <a href="/" class="mb-4 inline-block"><Logo height={30} role="img" aria-label="michael-smedley.co.uk" /></a>
         <p>
           Front-end engineer based in the UK. Building thoughtful interfaces and
           mixing the occasional weekend set.

@@ -1,13 +1,17 @@
 ---
 import Logo from "./../../assets/logo.svg";
 import NavOptions from "./NavOptions";
-const {pathname} = Astro.url;
+const { pathname } = Astro.url;
 ---
 
-<header class="bg-charcoal/88 text-jet-black p-4 sticky backdrop-blur-md top-0 z-10 border-b border-dove-gray">
+<header
+  class="bg-charcoal/88 text-jet-black p-4 sticky backdrop-blur-md top-0 z-10 border-b border-dove-gray"
+>
   <div class="container-sm flex gap-4 items-center">
     <div class="w-1/2">
-      <a href="/"><Logo height={30} /></a>
+      <a href="/" class=""
+        ><Logo height={30} class="inline-block" role="img" aria-label="michael-smedley.co.uk" /></a
+      >
     </div>
     <div class="w-1/2 text-right">
       <nav class="flex justify-end">
@@ -15,4 +19,10 @@ const {pathname} = Astro.url;
       </nav>
     </div>
   </div>
+
+  <a
+    href="#main-content"
+    class="sr-only focus:not-sr-only focus:absolute focus:top-16 focus:right-4 focus:bg-charcoal focus:text-jet-black focus:px-4 focus:py-2 focus:rounded"
+    >Skip to content</a
+  >
 </header>
