@@ -1,0 +1,19 @@
+[build]
+command = "npx eleventy"
+publish = "_site"
+
+[context.production]
+command = "npx eleventy"
+publish = "_site"
+
+[context.branch-deploy]
+command = "npx eleventy"
+publish = "_site"
+
+[context."2026"]
+command = ""
+publish = "."
+
+[context."2026-astro"]
+command = "npm astro build"
+publish = "./dist"
