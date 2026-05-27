@@ -5,23 +5,33 @@ import running from "./../../../assets/running.svg";
 import gaming from "./../../../assets/gaming.svg";
 ---
 
-<section class="p-4 py-20">
+<section class="p-4 py-20" aria-labelledby="interests-heading">
   <div class="container-sm">
     <div
       class="flex flex-col md:flex-row gap-4 md:justify-between md:items-center mb-12"
     >
-      <h2>Beyond the code</h2>
+      <h2 id="interests-heading">Beyond the code</h2>
       <p class="max-w-[32ch] text-jet-black/60">
         Side pursuits that keep me curious — and occasionally sleep-deprived.
       </p>
     </div>
 
-    <div class="grid md:grid-cols-3 gap-4 w-full">
-      <IconCard title="DJ" icon={headphones}>
-        <p>Regularly post my show Pulsewave, showcasing modern trance music</p>
-      </IconCard>
-      <IconCard title="Running" icon={running}>I run at least 5km a week, almost 3,000km logged in Nike Run Club</IconCard>
-      <IconCard title="Gaming" icon={gaming}>PlayStation for life, anything with a great story</IconCard>
-    </div>
+    <ul class="grid md:grid-cols-3 gap-4 w-full">
+      <li class="flex">
+        <IconCard title="DJ" icon={headphones}>
+          <p>Regularly post my show Pulsewave, showcasing modern trance music</p>
+        </IconCard>
+      </li>
+      <li class="flex">
+        <IconCard title="Running" icon={running}>
+          <p>I run at least 5km a week, almost 3,000km logged in Nike Run Club</p>
+        </IconCard>
+      </li>
+      <li class="flex">
+        <IconCard title="Gaming" icon={gaming}>
+          <p>PlayStation for life, anything with a great story</p>
+        </IconCard>
+      </li>
+    </ul>
   </div>
 </section>

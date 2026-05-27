@@ -9,12 +9,17 @@ const { pathname } = Astro.url;
 >
   <div class="container-sm flex gap-4 items-center">
     <div class="w-1/2">
-      <a href="/" class=""
-        ><Logo height={30} class="inline-block" role="img" aria-label="michael-smedley.co.uk" /></a
+      <a href="/">
+        <Logo
+          height={30}
+          class="inline-block"
+          role="img"
+          aria-label="Michael Smedley"
+        /></a
       >
     </div>
     <div class="w-1/2 text-right">
-      <nav class="flex justify-end">
+      <nav class="flex justify-end" aria-label="Primary navigation">
         <NavOptions pathname={pathname} client:load />
       </nav>
     </div>
