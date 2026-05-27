@@ -15,5 +15,5 @@ command = ""
 publish = "."
 
 [context."2026-astro"]
-command = "npm astro build"
+command = "npx astro build"
 publish = "./dist"
