@@ -44,7 +44,7 @@ export default function PostCard({ post }: Props) {
             </p>
 
             <h3 className="text-h3 font-display text-jet-black">
-              {postMeta.title} {postMeta.id}
+              {postMeta.title}
             </h3>
           </div>
         </header>
