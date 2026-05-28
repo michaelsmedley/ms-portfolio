@@ -70,10 +70,6 @@
     }
   }
 
-  #site-nav a[aria-current="page"] {
-    color: red;
-  }
-
   footer {
     svg {
       path {

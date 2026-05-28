@@ -39,7 +39,7 @@ export default function NavOptions({ pathname }: { pathname: string }) {
             <a
               href={link.link}
               className={`${pathname.includes(link.link) ? "text-jet-black" : "text-jet-black/60"} hover:text-jet-black no-underline`}
-              aria-current={pathname === link.link ? "page" : undefined}
+              aria-current={pathname == link.link ? "page" : undefined}
             >
               {link.text}
             </a>
