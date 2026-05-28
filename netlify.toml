@@ -7,8 +7,8 @@ command = "npx eleventy"
 publish = "_site"
 
 [context.production]
-command = "npx eleventy"
-publish = "_site"
+command = "npx astro build"
+publish = "./dist"
 
 [context.branch-deploy]
 command = "npx eleventy"
