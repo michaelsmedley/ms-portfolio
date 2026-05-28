@@ -1,4 +1,8 @@
 [build]
+command = "npx astro build"
+publish = "./dist"
+
+[context."2025-backup"]
 command = "npx eleventy"
 publish = "_site"
 
