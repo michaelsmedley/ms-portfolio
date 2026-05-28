@@ -49,7 +49,7 @@ export default function NotesFilter({
         </section>
       )}
 
-      <section className="px-4 my-5">
+      <section className="px-4 my-5 mb-20">
         <div className="container-sm">
           {filteredPosts.length == 0 && <p>Hmm, nothing to see here</p>}
 

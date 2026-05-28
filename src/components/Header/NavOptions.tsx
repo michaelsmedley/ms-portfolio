@@ -31,7 +31,7 @@ export default function NavOptions({ pathname }: { pathname: string }) {
       </button>
       <ul
         id="site-nav"
-        className={`max-md:border-b border-dove-gray max-md:transition-all max-md:duration-200 max-md:ease-in-out max-md:-translate-y-10 justify-end sm:flex-col md:flex-row p-4 md:p-0 gap-7 max-md:py-7 md:gap-6 ${isMenuOpen ? "opacity-100 max-md:translate-y-0 max-md:pointer-events-auto" : "max-md:opacity-0 max-md:pointer-events-none"} flex fixed left-0 top-15.75 md:top-0 md:relative w-screen text-left max-md:bg-charcoal`}
+        className={`border-b md:border-0 border-dove-gray max-md:transition-all max-md:duration-200 max-md:ease-in-out max-md:-translate-y-10 justify-end flex-col md:flex-row p-4 md:p-0 gap-7 py-7 md:gap-6 ${isMenuOpen ? "opacity-100 max-md:translate-y-0 max-md:pointer-events-auto" : "max-md:opacity-0 max-md:pointer-events-none"} flex fixed left-0 top-15.75 md:top-0 md:relative w-screen text-left max-md:bg-charcoal`}
         aria-hidden={!isMenuOpen}
       >
         {links.map((link) => (
