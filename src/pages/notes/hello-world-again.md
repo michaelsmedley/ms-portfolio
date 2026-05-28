@@ -1,7 +1,7 @@
 ---
 title: Hello World... again
 category: General
-pubDate: 2026-09-23
+pubDate: 2026-05-28
 teaser: Turns out these days you can rebuild a website in a weekend!
 slug: hello-world-again
 layout: ../../layouts/Notes.astro
