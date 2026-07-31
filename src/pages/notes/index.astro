@@ -3,15 +3,16 @@ import Header from "../../components/Header/Header.astro";
 import Footer from "../../components/Footer/Footer.astro";
 import Layout from "../../layouts/Layout.astro";
 import NotesFilter from "./../../components/NotesFilter/NotesFilter";
+import type { Post } from "./../../components/Cards/PostCard/PostCard";
 
 const pageTitle = "Notes";
 
-const allPosts = Object.values(
+const allPosts: Post[] = Object.values(
   import.meta.glob("./../../pages/notes/*.md", { eager: true }),
 );
 
 const categories = [
-  ...new Set(allPosts.map((post: any) => post.frontmatter.category)),
+  ...new Set(allPosts.map((post) => post.frontmatter.category)),
 ].sort();
 ---
 
@@ -24,7 +25,7 @@ const categories = [
     >
       <div>
         <h1 class="text-subheader mb-4 font-normal" id="notes-title">Notes</h1>
-        <p class="text-lg text-jet-black/60">
+        <p class="text-lg text-jet-black/70">
           A collection of thoughts and ideas, mainly so I don't forget them!
         </p>
       </div>

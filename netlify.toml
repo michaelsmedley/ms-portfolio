@@ -11,8 +11,8 @@ command = "npx astro build"
 publish = "./dist"
 
 [context.branch-deploy]
-command = "npx eleventy"
-publish = "_site"
+command = "npx astro build"
+publish = "./dist"
 
 [context."2026"]
 command = ""

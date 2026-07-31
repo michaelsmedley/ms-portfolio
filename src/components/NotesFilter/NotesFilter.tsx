@@ -1,5 +1,5 @@
 import type { JSX } from "astro/jsx-runtime";
-import PostCard from "../Cards/PostCard/PostCard";
+import PostCard, { type Post } from "../Cards/PostCard/PostCard";
 import { useMemo, useState } from "react";
 
 export default function NotesFilter({
@@ -7,10 +7,10 @@ export default function NotesFilter({
   posts,
 }: {
   categories: string[];
-  posts: any[];
+  posts: Post[];
 }): JSX.Element {
   const [category, setCategory] = useState<string | null>(null);
-  const [filteredPosts, setFilteredPosts] = useState<any[]>(posts);
+  const [filteredPosts, setFilteredPosts] = useState<Post[]>(posts);
 
   const toggleCategory = (cat: string): void => {
     setCategory(category == cat ? null : cat);
@@ -34,7 +34,7 @@ export default function NotesFilter({
           <div className="container-sm overflow-x-auto scrollbar-thin">
             <ul className="flex gap-4">
               {categories.map((cat: string) => (
-                <li>
+                <li key={cat}>
                   <button
                     onClick={() => toggleCategory(cat)}
                     className={`button-style hover:border-persimmon hover:text-persimmon cursor-pointer ${cat == category ? "border-persimmon text-persimmon" : ""}`}
@@ -56,7 +56,7 @@ export default function NotesFilter({
           {filteredPosts.length > 0 && (
             <ul aria-live="polite">
               {filteredPosts.map((post) => (
-                <li>
+                <li key={post.frontmatter.id}>
                   <PostCard post={post} />
                 </li>
               ))}
