@@ -38,7 +38,7 @@ export default function NavOptions({ pathname }: { pathname: string }) {
         onClick={() => setIsMenuOpen(!isMenuOpen)}
       >
         <span className="sr-only">
-          ${isMenuOpen ? "Close menu" : "Open menu"}
+          {isMenuOpen ? "Close menu" : "Open menu"}
         </span>
         <span className="menu-toggle__bar"></span>
       </button>
@@ -51,8 +51,9 @@ export default function NavOptions({ pathname }: { pathname: string }) {
           <li key={link.id}>
             <a
               href={link.link}
-              className={`${pathname.includes(link.link) ? "text-jet-black" : "text-jet-black/60"} hover:text-jet-black no-underline`}
+              className={`${pathname.includes(link.link) ? "text-jet-black" : "text-jet-black/70"} hover:text-jet-black no-underline`}
               aria-current={pathname == link.link ? "page" : undefined}
+              tabIndex={isSmallViewport && !isMenuOpen ? -1 : undefined}
             >
               {link.text}
             </a>

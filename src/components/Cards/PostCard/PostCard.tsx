@@ -1,13 +1,13 @@
-type PostMeta = {
+export type PostMeta = {
   slug: string;
   pubDate: string;
   category: string;
   title: string;
   teaser: string;
-  id: number | string;
+  id: number;
 };
 
-type Post = {
+export type Post = {
   frontmatter: PostMeta;
 };
 
@@ -31,7 +31,7 @@ export default function PostCard({ post }: Props) {
     <article>
       <a
         href={`/notes/${postMeta.slug}`}
-        className="no-underline before:content-[''] before:absolute before:w-full before:h-full before:inset-0 hover:before:bg-dove-gray/40 relative grid py-4 md:py-8 gap-2 md:gap-6 grid-rows-2 text-jet-black/60 text-sm border-t border-dove-gray"
+        className="no-underline before:content-[''] before:absolute before:w-full before:h-full before:inset-0 hover:before:bg-dove-gray/40 relative grid py-4 md:py-8 gap-2 md:gap-6 grid-rows-2 text-jet-black/70 text-sm border-t border-dove-gray"
       >
         <header className="z-2 grid grid-cols-1 md:grid-cols-[6.5rem_1fr] gap-4">
           <time dateTime={isoDate}>
